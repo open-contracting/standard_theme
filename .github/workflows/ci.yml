@@ -1,5 +1,8 @@
 name: CI
-on: [push, pull_request]
+on:
+  push:
+    branches: [open_contracting]
+  pull_request:
 jobs:
   build:
     runs-on: ubuntu-latest
